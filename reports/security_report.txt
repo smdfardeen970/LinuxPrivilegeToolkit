@@ -1,0 +1,68 @@
+LINUX SECURITY SCAN REPORT
+Date: 2026-12-04 06:54:27
+=============================================
+
+===== SYSTEM INFORMATION =====
+Operating System: Linux
+Hostname: kali
+Kernel Version: 6.19.14+kali-amd64
+Current User: kali
+Python Version: 3.14.8
+Process ID: 80714
+==============================
+
+===== PERMISSION SECURITY SCAN =====
+
+Path: /etc/passwd
+Permissions: -rw-r--r--
+No basic permission warning detected.
+
+Path: /etc/shadow
+Permissions: -rw-r-----
+No basic permission warning detected.
+
+Path: /tmp
+Permissions: drwxrwxrwt
+No basic permission warning detected.
+
+===== SCAN COMPLETED =====
+
+===== SUID SECURITY SCAN =====
+[SUID FOUND] /usr/bin/chfn
+[SUID FOUND] /usr/bin/sg
+[SUID FOUND] /usr/bin/umount
+[SUID FOUND] /usr/bin/kismet_cap_hak5_wifi_coconut
+[SUID FOUND] /usr/bin/kismet_cap_ubertooth_one
+[SUID FOUND] /usr/bin/kismet_cap_ti_cc_2540
+[SUID FOUND] /usr/bin/kismet_cap_nrf_52840
+[SUID FOUND] /usr/bin/rsh-redone-rlogin
+[SUID FOUND] /usr/bin/pkexec
+[SUID FOUND] /usr/bin/rsh-redone-rsh
+[SUID FOUND] /usr/bin/rsh
+[SUID FOUND] /usr/bin/su
+[SUID FOUND] /usr/bin/kismet_cap_nrf_51822
+[SUID FOUND] /usr/bin/kismet_cap_linux_wifi
+[SUID FOUND] /usr/bin/kismet_cap_ti_cc_2531
+[SUID FOUND] /usr/bin/kismet_cap_nrf_mousejack
+[SUID FOUND] /usr/bin/passwd
+[SUID FOUND] /usr/bin/ntfs-3g
+[SUID FOUND] /usr/bin/sudoedit
+[SUID FOUND] /usr/bin/kismet_cap_rz_killerbee
+[SUID FOUND] /usr/bin/kismet_cap_linux_bluetooth
+[SUID FOUND] /usr/bin/rlogin
+[SUID FOUND] /usr/bin/gpasswd
+[SUID FOUND] /usr/bin/newgrp
+[SUID FOUND] /usr/bin/chsh
+[SUID FOUND] /usr/bin/kismet_cap_nxp_kw41z
+[SUID FOUND] /usr/bin/sudo
+[SUID FOUND] /usr/bin/fusermount
+[SUID FOUND] /usr/bin/mount
+[SUID FOUND] /usr/bin/fusermount3
+
+===== SUID SCAN COMPLETED =====
+
+===== SUDO SECURITY SCAN =====
+Sudo permissions could not be checked.
+sudo: a password is required
+
+===== SUDO SCAN COMPLETED =====
